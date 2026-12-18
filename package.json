@@ -52,7 +52,7 @@
     "markdown-it": "^13.0.2",
     "material-colors": "^1.2.6",
     "mathjs": "^11.11.2",
-    "moment": "^2.29.4",
+    "moment": "^2.31.0",
     "mongoose": "^7.6.2",
     "morgan": "^1.10.0",
     "multer": "^2.0.0-rc.4",
